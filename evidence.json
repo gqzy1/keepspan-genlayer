@@ -1,0 +1,52 @@
+{
+  "owner": "0x3add752468e6d5d5efd22f11e3bbb3eb51955a83",
+  "sha256": "1d02452e71e317189cf6c78115be5cc7166665309758c6a94f96ef8894a8722e",
+  "deploy": "0x93a83329e85eea73832ebe3d37800877173b79e0fb22a2ed3617650cf759c0af",
+  "address": "0x35C45451F8971b9ea178Cf88490c3970F12eBDfd",
+  "entry0": "0x1cb635fddfcf6936ad820127e7c0b36a58dcf97a7d9872239c836637c5b8a76f",
+  "entry1": "0xb4ca0ce850e0aa048d81facf5194e49bf3a4ec30f2bfac2d0e6f9bedd3569663",
+  "seal": "0xac266e75f3c91391ef0ea587814e6b82cb863b1305a5d8414565bff4b6b976e3",
+  "duplicate": "0x1b7f206a03cfdf8b11bf1d0021553ad2c347d1e2c6506b0293ee37d0d81ea605",
+  "blocked": "0x7044eb236fcc4628afe958b69d13e24788bacbe4a9d9fffe36b146c3dc763406",
+  "states": [
+    {
+      "source": [
+        "Keep for at least ninety days",
+        "Erase no later than day 120"
+      ],
+      "codes": [
+        "B",
+        "E"
+      ],
+      "proof": {
+        "earliest": 90,
+        "latest": 120,
+        "blockingPairs": [],
+        "ready": true
+      },
+      "status": "SEALED"
+    },
+    {
+      "source": [
+        "Keep for at least 90 days",
+        "Delete by day 60"
+      ],
+      "codes": [
+        "B",
+        "D"
+      ],
+      "proof": {
+        "earliest": 90,
+        "latest": 60,
+        "blockingPairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "ready": false
+      },
+      "status": "BLOCKED"
+    }
+  ]
+}

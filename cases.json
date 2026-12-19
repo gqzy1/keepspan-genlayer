@@ -1,0 +1,14 @@
+{
+  "method": "reconcile",
+  "examples": [
+    [
+      "Keep for at least ninety days",
+      "Erase no later than day 120"
+    ],
+    [
+      "Keep for at least 90 days",
+      "Delete by day 60"
+    ]
+  ],
+  "rule": "For the same record from day zero classify each retention clause. A keep at least 30 days, B keep at least 90 days, C delete by day 30, D delete by day 60, E delete by day 120. Other or multiple rules means ?."
+}

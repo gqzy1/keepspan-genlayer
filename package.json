@@ -1,0 +1,12 @@
+{
+  "name": "keepspan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python -m unittest -v",
+    "verify": "node live.js"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.1"
+  }
+}
