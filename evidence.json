@@ -1,52 +1,72 @@
 {
-  "owner": "0x3add752468e6d5d5efd22f11e3bbb3eb51955a83",
-  "sha256": "1d02452e71e317189cf6c78115be5cc7166665309758c6a94f96ef8894a8722e",
-  "deploy": "0x93a83329e85eea73832ebe3d37800877173b79e0fb22a2ed3617650cf759c0af",
-  "address": "0x35C45451F8971b9ea178Cf88490c3970F12eBDfd",
-  "entry0": "0x1cb635fddfcf6936ad820127e7c0b36a58dcf97a7d9872239c836637c5b8a76f",
-  "entry1": "0xb4ca0ce850e0aa048d81facf5194e49bf3a4ec30f2bfac2d0e6f9bedd3569663",
-  "seal": "0xac266e75f3c91391ef0ea587814e6b82cb863b1305a5d8414565bff4b6b976e3",
-  "duplicate": "0x1b7f206a03cfdf8b11bf1d0021553ad2c347d1e2c6506b0293ee37d0d81ea605",
-  "blocked": "0x7044eb236fcc4628afe958b69d13e24788bacbe4a9d9fffe36b146c3dc763406",
+  "peer": "0x951bfe18dc102aed10bada0787b2ba39a3f03882",
+  "owner": "0x206bcc6342dbd9cd3f1bd78322a2676ea58e61b8",
+  "sha256": "3fe3fe41ab670bbb54b3ab52e615a2d84ea60a607ddc02b6635d60f5b411757e",
+  "deploy": "0x4d88eeeddd82de9d12dc83122a265c7275f6254e096c5374047307a9d22a6278",
+  "address": "0x56a46CfEC568A7ACa59A996F107040267d8e5AAf",
+  "open0": "0x8a128b3f98becae01efce6c577c31fdd678c067ebbe90d3a0b2ce843eb9a1118",
+  "review0": "0x6b34a8da9f0f8f4a6c9fd2bddc23829e1a514e257d4fc945885f1dd3be590bd5",
+  "act0": "0xe7f191fafb947ce10d55ba8a61b189388762ada67a8ea1b855f62c18af95f3dc",
+  "open1": "0x82b1e2c6c6af9524f1c3f192274f927a80b8d5566750a73ce4268afd9355e565",
+  "review1": "0xb3f1d3a5472a1525d70cae7609e60ed0ec1f91f8454256335d0b5bdaa35251d5",
+  "act1": "0xe757aab8f99bc0a279e8b3dc4c6f12ad08fff2db3d688b96aa360618986fa8f3",
+  "wrongRole": "0x9a1b3edf7822822661a638a4c1e6f6d8af6b3762ba37c41863ee28460170db23",
   "states": [
     {
-      "source": [
-        "Keep for at least ninety days",
-        "Erase no later than day 120"
+      "owner": "0x206bcc6342dbd9cd3f1bd78322a2676ea58e61b8",
+      "peer": "0x951bfe18dc102aed10bada0787b2ba39a3f03882",
+      "first": [
+        "Keep the file for at least forty-seven days."
       ],
-      "codes": [
-        "B",
-        "E"
-      ],
-      "proof": {
-        "earliest": 90,
-        "latest": 120,
-        "blockingPairs": [],
-        "ready": true
-      },
-      "status": "SEALED"
-    },
-    {
-      "source": [
-        "Keep for at least 90 days",
-        "Delete by day 60"
-      ],
-      "codes": [
-        "B",
-        "D"
+      "status": "AUTHORIZED",
+      "second": [
+        "Erase by day 83 inclusive."
       ],
       "proof": {
-        "earliest": 90,
-        "latest": 60,
-        "blockingPairs": [
+        "status": "COMPATIBLE",
+        "bounds": [
+          [
+            47,
+            null,
+            false
+          ],
           [
             0,
-            1
+            83,
+            false
           ]
         ],
-        "ready": false
-      },
-      "status": "BLOCKED"
+        "earliest": 47,
+        "latest": 83
+      }
+    },
+    {
+      "owner": "0x206bcc6342dbd9cd3f1bd78322a2676ea58e61b8",
+      "peer": "0x951bfe18dc102aed10bada0787b2ba39a3f03882",
+      "first": [
+        "Retain for no fewer than 75 days."
+      ],
+      "status": "CONFLICT",
+      "second": [
+        "Delete no later than day 42."
+      ],
+      "proof": {
+        "status": "CONFLICT",
+        "bounds": [
+          [
+            75,
+            null,
+            false
+          ],
+          [
+            0,
+            42,
+            false
+          ]
+        ],
+        "earliest": 75,
+        "latest": 42
+      }
     }
   ]
 }
